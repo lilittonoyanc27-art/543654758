@@ -1,0 +1,6 @@
+{
+  "name": "Los tiempos del pasado — Поле Чудес",
+  "description": "Интерактивная игра «Поле чудес» на чистом JS для изучения прошедших времён испанского языка с переводом на армянский по клику.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
